@@ -4,7 +4,7 @@ title: Ongoing Research Weekly Updates
 subtitle: 
 excerpt_image: assets/images/excerpt-phyclops-bsky-Screenshot_2025-08-14_14-36-22.jpg
 categories: update
-tags: [update]
+tags: update phfrontpage
 top: 1
 ---
 
