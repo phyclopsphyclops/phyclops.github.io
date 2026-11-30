@@ -16,7 +16,7 @@
     <!-- Normal list item  AND my custom TAG phfrontpage is required-->
     {%- assign post_item_class = "" -%}
       {%- assign posts = site.posts
-        | where: 'tag', 'phfrontpage'
+        | where: "tags", "phfrontpage"
         | sort: "top" -%}    
     {%- for post in posts -%}
       {%- include views/pagination-item.html -%}
