@@ -4,7 +4,7 @@ title: Phyclops-One v2 kit
 subtitle: Battery Powered Standalone Plant Signal Recorder
 excerpt_image: /assets/images/PhyclopsOne-v2-photo01.jpg
 categories: products
-tags: devices phfrontpage
+tags: phfrontpage
 ---
 
 ## Phyclops-One v2 kit
