@@ -4,7 +4,7 @@ title: Latest Research Article - Plant Electrical Reactions
 subtitle: 
 excerpt_image: /assets/images/excerpt-bioRxiv-paper-phyclops-2024-12-05-Screenshot_2024-12-06_06-31-36.jpg
 categories: research
-tags: [research,data]
+tags: research data phfrontpage
 top: 2
 ---
 
