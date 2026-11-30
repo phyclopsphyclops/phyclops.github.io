@@ -13,10 +13,10 @@
   <!-- Post list links -->
   <ul class="post-list {{ image_style }}">
 
-    <!-- Normal list item -->
+    <!-- Normal list item  AND my custom TAG phfrontpage is required-->
     {%- assign post_item_class = "" -%}
       {%- assign posts = site.posts
-        | where: 'tags', 'devices'
+        | where: 'tags', 'phfrontpage'
         | sort: "top" -%}    
     {%- for post in posts -%}
       {%- include views/pagination-item.html -%}
