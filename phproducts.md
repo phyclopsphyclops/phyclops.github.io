@@ -1,4 +1,4 @@
 ---
-layout: archives
+layout: phproducts
 title: Products
 ---
