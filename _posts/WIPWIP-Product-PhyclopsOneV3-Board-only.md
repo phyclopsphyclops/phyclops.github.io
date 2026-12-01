@@ -26,7 +26,7 @@ tags: [devices]
 
 <br><br>
 
-[Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
+[Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads)
 
 
 
