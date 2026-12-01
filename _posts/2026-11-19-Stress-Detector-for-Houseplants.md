@@ -2,7 +2,7 @@
 layout: post
 title: Stress Detector for Houseplants
 subtitle: 
-excerpt_image: assets/images/excerpt-Citrus-with-PhyclopsHOME-SDv01-20261201.jpg
+excerpt_image: assets/images/excerpt-Citrus-with-PhyclopsHOME-SDv01-20261201-1.jpg
 categories: products
 tags: devices phfrontpage
 top: 1
