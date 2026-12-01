@@ -21,21 +21,14 @@ tags: [devices]
   <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
 </form -->
 <br><br>
-<center><b>Upgrade of the sold-out version 2, with improved firmware and a newly included battery holder (requires soldering) for compactness and independent continuous operation between 18 and 20 days.</b></center>
+<center><b>Upgrade to version 3 of the sold-out version 2, with improved firmware</b></center>
 
 
 <br><br>
-What can you do with this ?
 
 [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
 
-Example: How to connect it to a plant (Indoor/Outdoor)
 
-Board with all components in place (some soldering is required)
-
-![Assembled board with capacitors and pin headers][PHOTO2]
-
-(Some soldering is required)
 
 ![Unassembled board with hand for size comparison][PHOTO3]
 
