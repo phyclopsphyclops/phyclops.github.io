@@ -1,10 +1,10 @@
 ---
 layout: post
-title: Hardware
+title: Hardware - DIY
 subtitle: Amplifiers, Microcontrollers, Electrodes etc.
 excerpt_image: /assets/images/excerpt-hardware-symbol.jpg
 categories: hardware
-tags: [hardware]
+tags: hardware diy
 ---
 
 ## Amplifier Version 2 - Schematic
