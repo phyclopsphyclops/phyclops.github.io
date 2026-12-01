@@ -1,8 +1,7 @@
-
 ---
 layout: post
 title: PhyclopsHOME v1 - Ready
-subtitle: Plant Stress Detector
+subtitle: Plant Stress Detector - Battery Powered - To Use With App
 excerpt_image: /assets/images/PhyclopsOne-v2-photo01.jpg
 categories: products
 tags: [devices]
