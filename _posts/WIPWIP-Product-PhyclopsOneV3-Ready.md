@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: PhyclopsOne v3 - Ready
