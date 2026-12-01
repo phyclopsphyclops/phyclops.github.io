@@ -1,7 +1,7 @@
 ---
 layout: post
-title: PhyclopsOne v3 
-subtitle: Battery Powered Standalone Plant Signal Recorder
+title: PhyclopsOne v3 - Board only
+subtitle: Battery Powered Plant Signal Recorder
 excerpt_image: /assets/images/PhyclopsOne-v2-photo01.jpg
 categories: products
 tags: [devices]
