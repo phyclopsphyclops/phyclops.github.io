@@ -14,4 +14,8 @@ tags: [data]
 To request access to the full dataset send an email to phyclops at protonmail dot com. Note that this specific collection of electrophysiology recordings contains unwanted noise, but it can still be useful for getting a 'feel for the data', which is why we make it available here. For details on what is being recorded see the included Readme file. 
 
 As of October 2024 there are many more different datasets for a variety of other plants both potted and wild, indoor and outdoor.
+
+Note that this recording was done with one of our first devices. The voltage accuracy was moderate. It was prone to electromagnetic noise and the sampling frequency of 400 Hz was unnecessarily high.
+
+The devices we currently use, like the [Link pending]PhyclopsOne v3[Link pending], provide better voltage accuracy and stability, are robust with regard to electromagnetic noise and can therefore be deployed in indoor settings. 
 <br/>
