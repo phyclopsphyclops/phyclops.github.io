@@ -21,7 +21,7 @@ tags: [devices]
   <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
 </form -->
 <br><br>
-<center><b>Upgrade of the sold-out version 2, with improved firmware and a newly included battery holder (requires soldering) for compactness and independent continuous operation between 18 and 20 days.</b></center>
+<center><b>Upgrade of the sold-out version 2, with improved firmware. No soldering requires, just unpack and connect to your plant right away.</b></center>
 
 
 <br><br>
