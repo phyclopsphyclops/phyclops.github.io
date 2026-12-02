@@ -39,7 +39,7 @@ electrical signals plants send through their bodies to communicate,
 very similar to the electrical singnaling that happens in animal 
 nervous systems.
 
-![](/assets/images/Screenshot_20261001-105652_PhyclopsHomeClient.png)
+![](/assets/images/Screenshot_20261202-112651_PhyclopsHomeClient.png)
 
 Our method allows you to see plant stress within the first two to four 
 hours after it first appears and usually days or weeks before any physical 
