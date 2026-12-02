@@ -1,6 +1,6 @@
 ---
 layout: post
-title: PhyclopsOne v3 - Ready
+title: PhyclopsOne v3 - Ready To Go
 subtitle: Plant Signal Recorder - Battery Powered
 excerpt_image: /assets/images/P1v3-Ready-aa-assembled.jpg
 categories: products
@@ -21,11 +21,11 @@ tags: [devices]
   <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
 </form -->
 <br><br>
-<center><b>Upgrade of the sold-out version 2, with improved firmware. No soldering required, just unpack, insert batteries and microSD card and connect to your plant right away.</b></center>
+<center><b>Upgrade of the sold-out version 2. Same size, optimized layout and improved firmware that makes handling easier. No soldering is required, just unpack, insert batteries, a microSD card and connect to your plant right away.</b></center>
 
 
 <br><br>
-[Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
+[Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads)
 
 
 
