@@ -2,7 +2,7 @@
 layout: post
 title: Electrodes - Microneedle
 subtitle: Plant Microneedle Electrodes for Stem, Branch or Petiole
-excerpt_image: /assets/images/PhyclopsOne-v2-photo01.jpg
+excerpt_image: /assets/images/P1v3-Ready-cc-electrodes.jpg
 categories: products
 tags: [electrodes]
 ---
