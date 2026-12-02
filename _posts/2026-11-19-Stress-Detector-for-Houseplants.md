@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Stress Detector for Houseplants
-subtitle: 
+subtitle: The best spot for your plant is where stress is lowest
 excerpt_image: assets/images/excerpt-Citrus-with-PhyclopsHOME-SDv01-20261201-1.jpg
 categories: products
 tags: devices phfrontpage
@@ -39,6 +39,8 @@ electrical signals plants send through their bodies to communicate,
 very similar to the electrical singnaling that happens in animal 
 nervous systems.
 
+![](/assets/images/Screenshot_20261001-105652_PhyclopsHomeClient.png)
+
 Our method allows you to see plant stress within the first two to four 
 hours after it first appears and usually days or weeks before any physical 
 symptoms such as leafloss or wilting become visible, giving you
@@ -46,13 +48,11 @@ enough time to identify and remove the most likely source of the stress.
 
 ![](/assets/images/Screenshot_20260921-081120_PhyclopsHomeClient.png)
 
-![](/assets/images/Screenshot_20261001-105652_PhyclopsHomeClient.png)
-
-Our plant stress detector, the [link pending ]PhyclopsHOME-SDv01[link pending], 
+Our plant stress detector, the [link pending ]PhyclopsHOMEv01[link pending], 
 is best used right after you have bought a new plant for your home and need to 
 find the right spot for it. Pick a place for your new plant, connect the 
 detector and for the next two to three days [observe the stress levels
-with the App](/App.html). If stress is low, you have found the right spot 
+through the App](/App.html). If stress is low you have found the right spot 
 and can disconnect the detector. If stress is high you should move 
 the plant to a different spot and again monitor stress levels for two 
 to three days. Do this until you have found a spot where the stress 
@@ -63,7 +63,7 @@ home environment the new plant considers stressful, leave the detector
 connected and observe how your plant responds. You will be 
 amazed by this simple but powerful insight into a plant's life.
 
-This is science, not superstition!
+Plant stress is science, it is measurable. It is not superstition!
 
 # Using the App (screencast)
 ![Using the App](https://youtu.be/NZ41T24oKRc)  
