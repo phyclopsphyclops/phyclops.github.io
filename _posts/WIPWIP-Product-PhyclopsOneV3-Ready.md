@@ -13,7 +13,7 @@ tags: [devices]
 
 |--|--|
 | :---- | --------------: | 
-| PhyclopsOne-v3 board soldered to a battery holder  <br><br>  Two microneedle electrode pairs and a 4-lead cable (40cm) <br><br>  20 days of operation when powered by two 18650 batteries (2x2000 mAh in parallel) <br><br> Size 80 x 40 mm <br><br> +   |  ![Battery Powered Standalone Plant Signal Recorder][PHOTO1]    |
+| PhyclopsOne-v3 ready to go! <br><br> Board soldered to a battery holder  <br><br>  Two microneedle electrode pairs and a 4-lead cable (40cm) <br><br>  20 days of operation when powered by two 18650 batteries (2x2000 mAh in parallel) <br><br> Size 80 x 40 mm <br><br>    |  ![Battery Powered Plant Signal Recorder with electrodes and battery case, assembled](/assets/images/P1v3-Ready-aa-assembled.jpg) <br>  ![Battery Powered Plant Signal Recorder with electrodes and battery case, separate items](/assets/images/P1v3-Ready-bb-board-batcase-electrodes-wires.jpg)  <br>  ![Microneedle electrodes, two pairs](/assets/images/P1v3-Ready-cc-electrodes.jpg)  |
 
 <style>.pp-8EN8VRMUQQPNC{text-align:center;border:none;border-radius:0.25rem;min-width:11.625rem;padding:0 2rem;height:2.625rem;font-weight:bold;background-color:#FFD140;color:#000000;font-family:"Helvetica Neue",Arial,sans-serif;font-size:1rem;line-height:1.25rem;cursor:pointer;}</style>
 <!-- form action="https://www.paypal.com/ncp/payment/8EN8VRMUQQPNC" method="post" target="_blank" style="display:inline-grid;justify-items:center;align-content:start;gap:0.5rem;">
