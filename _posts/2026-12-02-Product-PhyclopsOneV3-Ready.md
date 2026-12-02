@@ -21,7 +21,7 @@ tags: [devices]
   <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
 </form -->
 <br><br>
-<center><b>Upgrade of the sold-out version 2, with improved firmware. No soldering requires, just unpack and connect to your plant right away.</b></center>
+<center><b>Upgrade of the sold-out version 2, with improved firmware. No soldering required, just unpack, insert batteries and microSD card and connect to your plant right away.</b></center>
 
 
 <br><br>
