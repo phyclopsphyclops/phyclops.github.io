@@ -2,7 +2,7 @@
 layout: post
 title: PhyclopsOne v3 - Ready
 subtitle: Plant Signal Recorder - Battery Powered
-excerpt_image: /assets/images/PhyclopsOne-v2-photo01.jpg
+excerpt_image: /assets/images/P1v3-Ready-aa-assembled.jpg
 categories: products
 tags: [devices]
 ---
