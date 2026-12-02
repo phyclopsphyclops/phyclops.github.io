@@ -9,7 +9,7 @@ tags: [devices]
 
 
 
-## PhyclopsOne v3 - Ready
+## PhyclopsOne v3 - Ready To Go
 
 |--|--|
 | :---- | --------------: | 
@@ -25,19 +25,8 @@ tags: [devices]
 
 
 <br><br>
-What can you do with this ?
-
 [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
 
-Example: How to connect it to a plant (Indoor/Outdoor)
-
-Board with all components in place (some soldering is required)
-
-![Assembled board with capacitors and pin headers][PHOTO2]
-
-(Some soldering is required)
-
-![Unassembled board with hand for size comparison][PHOTO3]
 
 
 
