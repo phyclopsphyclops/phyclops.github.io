@@ -28,5 +28,7 @@ tags: [devices]
 
 [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads)
 
+Plot of a 2-channel 6-day recording session on a Ficus (Indoor) sampled at 10 Hz, voltage accuracy < 1 mV.
+![Two channel recording example plot](/assets/images/sub04FIC-Screenshot_2026-04-15_11-30-36.jpg) 
 
 
