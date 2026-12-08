@@ -29,7 +29,7 @@ tags: [devices]
 [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev3-downloads)
 
 <br><br>
-Plot of a 2-channel 6-day recording session on a Ficus (Indoor) sampled at 10 Hz, voltage accuracy < 1 mV. On April 13th there is a visible spike-like reaction on both channels caused by spraying/misting the Ficus with water from a spray bottle. This plant reaction to impacting water droplets is a well known phenomenon described in the scientific literature.
+Plot of a 2-channel 6-day recording session on a Ficus (Indoor) sampled at 10 Hz, voltage accuracy < 1 mV. On April 13th there is a visible spike-like reaction on both channels caused by spraying/misting the Ficus with water from a spray bottle. This plant reaction to impacting water droplets is a well known phenomenon described in the [scientific literature](https://www.lunduniversity.lu.se/article/impact-water-droplets-leaves-quickly-triggers-stress-responses-plants).
 ![Two channel recording example plot](/assets/images/sub04FIC-Screenshot_2026-04-15_11-30-36.jpg) 
 
 
