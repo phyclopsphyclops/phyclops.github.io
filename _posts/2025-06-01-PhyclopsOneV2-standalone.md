@@ -21,10 +21,9 @@ tags: devices
 <br><br>
 <center><b>SOLD OUT!</b></center>
 <br>
-Send us an e-mail to <b>phyclops</b> at <b>protonmail.com</b> if you are interested to purchase this device. The approximate price is 60 EUR plus shipping. If we get a sufficient number of requests we will have the next batch fabricated.
+This board is not available anymore. Instead we suggest that you have a look at the upgraded [PhyclopsOne v3](/products/2026/12/02/Product-PhyclopsOneV3-Ready.html). It has the same capabilities and electrical characteristics, includes a battery holder, microneedle electrodes, requires no soldering and has optimized firmware that make handling easier. 
 
 <br><br>
-What can you do with this ?
 
 [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
 
