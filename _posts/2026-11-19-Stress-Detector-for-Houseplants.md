@@ -69,5 +69,5 @@ Plant stress is science, it is measurable. It is not superstition!
 ![Using the App](https://youtu.be/NZ41T24oKRc)  
 
 The App connects to the [link pending ]PhyclopsHOME device[link pending ]
-via Bluetooth and reads out the plant data. Once this data has been 
-copied to your phone it is analyzed for the presence of stress signals. 
+via Bluetooth and copies data to your phone where it is analyzed 
+for the presence of plant stress signals. 
