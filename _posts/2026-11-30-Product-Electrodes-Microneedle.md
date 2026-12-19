@@ -21,7 +21,8 @@ tags: [electrodes]
   <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
 </form -->
 <br><br>
-<center><b> Microneedle electrodes are one of the best options for establishing a stable connection to plant tissue. They work on nearly all common houseplants. Only succulents and cacti require different electrodes.  </b></center>
+<center><b> Microneedle electrodes (stainless steel) are among the best options for establishing a stable connection to plant tissue. They work on nearly all common houseplants. Only succulents and cacti require different electrodes. After experimenting with other common options such as Ag/AgCl
+silver (macro)needles, stainless steel (macro)needles and tungsten wire inserts we settled on microneedle electrodes. They cause only minimal tissue damage, they attach and detach easily and are cost efficient.</b></center>
 
 
 
