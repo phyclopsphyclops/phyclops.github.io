@@ -32,4 +32,14 @@ tags: [devices]
 Plot of a 2-channel 6-day recording session on a Ficus (indoor) sampled at 10 Hz, voltage accuracy < 1 mV. On April 13th there is a visible spike-like reaction on both channels caused by spraying/misting the Ficus with water from a spray bottle. This plant reaction to impacting water droplets is a well known phenomenon described in the [scientific literature](https://www.lunduniversity.lu.se/article/impact-water-droplets-leaves-quickly-triggers-stress-responses-plants).
 <br><br>
 ![Two channel recording example plot](/assets/images/sub04FIC-Screenshot_2026-04-15_11-30-36.jpg) 
+<br><br>
+Recording a Ficus
+<br/>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Dg-34PssHkM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br/>
 
+<br><br>
+Recording a Pelargonia
+<br/>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0p2S8RuOaRk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br/>
