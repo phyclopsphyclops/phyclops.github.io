@@ -2,7 +2,7 @@
 layout: post
 title: Everything you need to start the journey
 excerpt_image: assets/images/excerpt-Products1.jpg
-categories: products
+categories: update
 tags: devices phfrontpage
 top: 1
 ---
@@ -11,7 +11,7 @@ top: 1
 <br><br>
 # [Microneedle electrodes](/products/2026/11/30/Product-Electrodes-Microneedle.html) for best signal quality.
 <br><br>
-# Plant stress detector + [App](/App.html)
+# Plant stress detector (coming soon) + [App](/App.html)
 <br><br>
 # [Legacy devices](/products/2025/06/01/PhyclopsOneV2-standalone.html)
 
