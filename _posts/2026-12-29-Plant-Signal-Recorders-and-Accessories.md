@@ -11,7 +11,7 @@ top: 1
 <br><br>
 # [Microelectrodes](/products/2026/11/30/Product-Electrodes-Microneedle.html) for best signal quality.
 <br><br>
-[Link pending] Plant stress detector [Link pending] + [App](/App.html)
+# [Link pending] Plant stress detector [Link pending] + [App](/App.html)
 <br><br>
 # [Legacy devices](/products/2025/06/01/PhyclopsOneV2-standalone.html)
 
