@@ -8,15 +8,10 @@ tags: devices phfrontpage
 top: 1
 ---
 
+Affordable research grade plant voltage recorder with millivolt accuracy.
 
+Microelectrodes for best signal quality.
 
-Lorem Ipsum ...
+[Link pending] Plant stress detector [Link pending] + App
 
-![](/assets/images/Citrus-with-PhyclopsHOME-SDv01-20261105_084430.jpg)
-
-We at the Phyclops Project have found a way to detect plant stress
-
-## Plant Signal Recorders
-We at the Phyclops Project have found a way to detect plant stress.
-We at the Phyclops Project have found a way to detect plant stress.
-We at the Phyclops Project have found a way to detect plant stress.
+Legacy devices
