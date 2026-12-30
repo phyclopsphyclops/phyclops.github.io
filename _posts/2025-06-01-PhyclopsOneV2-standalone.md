@@ -25,9 +25,7 @@ This board is not available anymore. Instead we suggest that you have a look at 
 
 <br><br>
 
-[Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
-
-Example: How to connect it to a plant (Indoor/Outdoor)
+# [Software tools, firmware and documentation](https://github.com/phyclopsphyclops/PhyclopsOnev2-downloads)
 
 Board with all components in place (some soldering is required)
 
