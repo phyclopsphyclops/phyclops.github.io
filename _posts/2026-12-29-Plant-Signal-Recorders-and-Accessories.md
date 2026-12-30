@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Everything you need to start the journey
+title: Everything You Need To Start The Journey
 excerpt_image: assets/images/excerpt-Products1.jpg
 categories: update
 tags: devices phfrontpage
